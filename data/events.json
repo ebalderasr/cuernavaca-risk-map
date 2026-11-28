@@ -8086,5 +8086,29 @@
     "geo_confidence": "gazetteer_text",
     "extraction_confidence": 0.8,
     "dedupe_group_id": "12890ba1c450ffdc"
+  },
+  {
+    "id": "7ba551694610f8b2",
+    "fecha": "2026-11-24",
+    "hora": "08:00",
+    "municipio_detectado": null,
+    "location_scope": "colonia",
+    "location_name": "Del Empleado",
+    "coordenadas": [
+      18.9436225,
+      -99.2416338
+    ],
+    "buffer_meters": 500,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/camioneta-arrolla-motociclista-en-mexico-oaxaca-huye-victima-fue-trasladada-en-ambulancia-cuautla",
+    "resumen": "Camioneta arrolla a motociclista en la México-Oaxaca y huye",
+    "source_name": "Diario de Morelos",
+    "source_title": "Camioneta arrolla a motociclista en la México-Oaxaca y huye; la víctima fue trasladada en ambulancia a Cuautla",
+    "published_at": "2026-11-24T15:56:56-06:00",
+    "scraped_at": "2026-11-28T22:47:57Z",
+    "geo_confidence": "gazetteer_text",
+    "extraction_confidence": 0.8,
+    "dedupe_group_id": "b408ba9ceeb34292"
   }
 ]
