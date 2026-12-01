@@ -8254,5 +8254,53 @@
     "geo_confidence": "gazetteer_text",
     "extraction_confidence": 0.6,
     "dedupe_group_id": "ded1c7aa526035d4"
+  },
+  {
+    "id": "f357dbfb3600cc77",
+    "fecha": "2026-11-30",
+    "hora": "04:00",
+    "municipio_detectado": null,
+    "location_scope": "colonia",
+    "location_name": "Las Aguilas",
+    "coordenadas": [
+      18.8883402,
+      -99.2204737
+    ],
+    "buffer_meters": 500,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 6,
+    "fuente": "https://www.diariodemorelos.com/noticias/hallan-cadaver-envuelto-en-cobijas-en-colonia-aguilas-cuernavaca",
+    "resumen": "Hallan cadáver envuelto en cobijas en colonia Las Águilas de Cuernavaca",
+    "source_name": "Diario de Morelos",
+    "source_title": "Hallan cadáver envuelto en cobijas en colonia Las Águilas de Cuernavaca",
+    "published_at": "2026-11-30T12:44:44-06:00",
+    "scraped_at": "2026-12-01T07:43:12Z",
+    "geo_confidence": "gazetteer_text",
+    "extraction_confidence": 0.8,
+    "dedupe_group_id": "76af81d48b08c923"
+  },
+  {
+    "id": "71ec37463e51ddfb",
+    "fecha": "2026-11-30",
+    "hora": "19:00",
+    "municipio_detectado": null,
+    "location_scope": "colonia",
+    "location_name": "Satelite",
+    "coordenadas": [
+      18.9179378,
+      -99.2058987
+    ],
+    "buffer_meters": 500,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/muere-hombre-recibir-balazo-en-colonia-satelite-cuernavaca",
+    "resumen": "Muere hombre tras recibir balazo en colonia Satélite de Cuernavaca",
+    "source_name": "Diario de Morelos",
+    "source_title": "Muere hombre tras recibir balazo en colonia Satélite de Cuernavaca",
+    "published_at": "2026-11-30T12:31:50-06:00",
+    "scraped_at": "2026-12-01T07:43:12Z",
+    "geo_confidence": "gazetteer_text",
+    "extraction_confidence": 0.8,
+    "dedupe_group_id": "74798d1ff41a490d"
   }
 ]
