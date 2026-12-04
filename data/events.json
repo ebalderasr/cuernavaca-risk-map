@@ -8446,5 +8446,53 @@
     "geo_confidence": "gazetteer",
     "extraction_confidence": 0.5,
     "dedupe_group_id": "492b6a8ee2856c91"
+  },
+  {
+    "id": "cdad14759247c812",
+    "fecha": "2026-12-04",
+    "hora": "23:45",
+    "municipio_detectado": null,
+    "location_scope": "colonia",
+    "location_name": "Lazaro Cardenas",
+    "coordenadas": [
+      18.8922881,
+      -99.2303571
+    ],
+    "buffer_meters": 500,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 6,
+    "fuente": "https://www.diariodemorelos.com/noticias/muere-hombre-aplastado-por-caja-camion-volteo-mientras-reparaba-en-cuernavaca",
+    "resumen": "Muere hombre aplastado por caja de camión de volteo mientras lo reparaba en Cuernavaca",
+    "source_name": "Diario de Morelos",
+    "source_title": "Muere hombre aplastado por caja de camión de volteo mientras lo reparaba en Cuernavaca",
+    "published_at": "2026-12-04T11:53:00-06:00",
+    "scraped_at": "2026-12-04T23:56:30Z",
+    "geo_confidence": "gazetteer_text",
+    "extraction_confidence": 0.8,
+    "dedupe_group_id": "ca62271f32be50a4"
+  },
+  {
+    "id": "3f673e734956ef9a",
+    "fecha": "2026-12-01",
+    "hora": null,
+    "municipio_detectado": "Xochitepec",
+    "location_scope": "colonia",
+    "location_name": "Lazaro Cardenas",
+    "coordenadas": [
+      18.8922881,
+      -99.2303571
+    ],
+    "buffer_meters": 500,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/capturan-en-lomas-selva-presunto-extorsionador",
+    "resumen": "Capturan en Lomas de la Selva a presunto extorsionador",
+    "source_name": "Diario de Morelos",
+    "source_title": "Capturan en Lomas de la Selva a presunto extorsionador",
+    "published_at": "2026-12-01T11:25:41-06:00",
+    "scraped_at": "2026-12-04T23:56:33Z",
+    "geo_confidence": "gazetteer_text",
+    "extraction_confidence": 0.7,
+    "dedupe_group_id": "d92128a3bcc62e73"
   }
 ]
