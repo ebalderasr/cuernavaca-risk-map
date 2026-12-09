@@ -8710,5 +8710,29 @@
     "geo_confidence": "gazetteer_text",
     "extraction_confidence": 0.8,
     "dedupe_group_id": "b94d35f8730e93dd"
+  },
+  {
+    "id": "3671af494516eff8",
+    "fecha": "2026-12-08",
+    "hora": null,
+    "municipio_detectado": "Temixco",
+    "location_scope": "municipio",
+    "location_name": "Temixco",
+    "coordenadas": [
+      18.8593026,
+      -99.2393666
+    ],
+    "buffer_meters": 1000,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/sobrevive-hombre-ataque-armado-pide-ayuda-en-temixco",
+    "resumen": "Sobrevive hombre a ataque armado y pide ayuda en Temixco",
+    "source_name": "Diario de Morelos",
+    "source_title": "Sobrevive hombre a ataque armado y pide ayuda en Temixco",
+    "published_at": "2026-12-08T09:42:00-06:00",
+    "scraped_at": "2026-12-09T02:37:07Z",
+    "geo_confidence": "gazetteer",
+    "extraction_confidence": 0.5,
+    "dedupe_group_id": "e0c3dc5970b19d02"
   }
 ]
