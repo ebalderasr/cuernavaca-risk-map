@@ -8734,5 +8734,53 @@
     "geo_confidence": "gazetteer",
     "extraction_confidence": 0.5,
     "dedupe_group_id": "e0c3dc5970b19d02"
+  },
+  {
+    "id": "a389a189e568de62",
+    "fecha": "2026-12-09",
+    "hora": "23:00",
+    "municipio_detectado": null,
+    "location_scope": "colonia",
+    "location_name": "Antonio Barona",
+    "coordenadas": [
+      18.9517043,
+      -99.1968277
+    ],
+    "buffer_meters": 500,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 6,
+    "fuente": "https://www.diariodemorelos.com/noticias/detienen-en-cuernavaca-sujeto-por-robo-auto-persecucion-policial",
+    "resumen": "Detienen en Cuernavaca a un sujeto por robo de auto tras persecución policial",
+    "source_name": "Diario de Morelos",
+    "source_title": "Detienen en Cuernavaca a un sujeto por robo de auto tras persecución policial",
+    "published_at": "2026-12-09T15:54:00-06:00",
+    "scraped_at": "2026-12-10T06:52:38Z",
+    "geo_confidence": "gazetteer_text",
+    "extraction_confidence": 0.8,
+    "dedupe_group_id": "1520459cb471e199"
+  },
+  {
+    "id": "3da097da3f361fe1",
+    "fecha": "2026-12-08",
+    "hora": "10:00",
+    "municipio_detectado": null,
+    "location_scope": "colonia",
+    "location_name": "Antonio Barona",
+    "coordenadas": [
+      18.9517043,
+      -99.1968277
+    ],
+    "buffer_meters": 500,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/motociclista-lesionado-caer-en-bache-en-carretera-cuautla-cuernavaca-en-cuautlixco",
+    "resumen": "Motociclista lesionado en bache de la Cuautla–Cuernavaca, en Cuautlixco",
+    "source_name": "Diario de Morelos",
+    "source_title": "Motociclista lesionado tras caer en un bache en la carretera Cuautla–Cuernavaca, en Cuautlixco",
+    "published_at": "2026-12-08T17:57:05-06:00",
+    "scraped_at": "2026-12-10T06:52:40Z",
+    "geo_confidence": "gazetteer_text",
+    "extraction_confidence": 0.8,
+    "dedupe_group_id": "3566b469bc175740"
   }
 ]
