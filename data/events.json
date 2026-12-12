@@ -8782,5 +8782,29 @@
     "geo_confidence": "gazetteer_text",
     "extraction_confidence": 0.8,
     "dedupe_group_id": "3566b469bc175740"
+  },
+  {
+    "id": "9278808282af8729",
+    "fecha": "2026-12-10",
+    "hora": "22:30",
+    "municipio_detectado": "Yautepec",
+    "location_scope": "municipio",
+    "location_name": "Yautepec",
+    "coordenadas": [
+      18.8891562,
+      -99.0626377
+    ],
+    "buffer_meters": 1000,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 6,
+    "fuente": "https://www.diariodemorelos.com/noticias/aprehenden-tres-sujetos-por-desaparicion-dos-adolescentes",
+    "resumen": "Aprehenden a tres sujetos por desaparición de dos adolescentes",
+    "source_name": "Diario de Morelos",
+    "source_title": "Aprehenden a tres sujetos por desaparición de dos adolescentes",
+    "published_at": "2026-12-10T12:06:09-06:00",
+    "scraped_at": "2026-12-12T08:45:08Z",
+    "geo_confidence": "gazetteer",
+    "extraction_confidence": 0.6,
+    "dedupe_group_id": "ad2531e2f93de471"
   }
 ]
