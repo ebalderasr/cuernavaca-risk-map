@@ -8926,5 +8926,29 @@
     "geo_confidence": "gazetteer",
     "extraction_confidence": 0.5,
     "dedupe_group_id": "55ef75ecf2a77d80"
+  },
+  {
+    "id": "3e7b9d541baf9adf",
+    "fecha": "2026-12-13",
+    "hora": "20:00",
+    "municipio_detectado": "Temixco",
+    "location_scope": "municipio",
+    "location_name": "Temixco",
+    "coordenadas": [
+      18.8593026,
+      -99.2393666
+    ],
+    "buffer_meters": 1000,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/matan-motociclista-en-violento-robo-en-colonia-10-abril-en-temixco",
+    "resumen": "Matan a motociclista en Temixco tras violento robo en colonia 10 de Abril",
+    "source_name": "Diario de Morelos",
+    "source_title": "Matan a motociclista en violento robo en la colonia 10 de Abril, en Temixco",
+    "published_at": "2026-12-13T18:58:14-06:00",
+    "scraped_at": "2026-12-14T07:02:13Z",
+    "geo_confidence": "gazetteer",
+    "extraction_confidence": 0.6,
+    "dedupe_group_id": "cf464adc6c085ac4"
   }
 ]
