@@ -8950,5 +8950,29 @@
     "geo_confidence": "gazetteer",
     "extraction_confidence": 0.6,
     "dedupe_group_id": "cf464adc6c085ac4"
+  },
+  {
+    "id": "53db0f7be6ea67f7",
+    "fecha": "2026-12-14",
+    "hora": null,
+    "municipio_detectado": "Emiliano Zapata",
+    "location_scope": "municipio",
+    "location_name": "Emiliano Zapata",
+    "coordenadas": [
+      18.8478608,
+      -99.1843676
+    ],
+    "buffer_meters": 1000,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/persecucion-en-yecapixtla-termina-con-motociclista-herido-bala-en-pecho",
+    "resumen": "Hallan sin vida a un hombre dentro de casa en obra negra en Emiliano Zapata",
+    "source_name": "Diario de Morelos",
+    "source_title": "Hallan sin vida a un hombre dentro de casa en obra negra en Emiliano Zapata",
+    "published_at": "2026-12-14T17:48:00-06:00",
+    "scraped_at": "2026-12-15T13:18:05Z",
+    "geo_confidence": "gazetteer",
+    "extraction_confidence": 0.5,
+    "dedupe_group_id": "d0cfdc8f8e356f37"
   }
 ]
