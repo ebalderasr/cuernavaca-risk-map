@@ -8974,5 +8974,77 @@
     "geo_confidence": "gazetteer",
     "extraction_confidence": 0.5,
     "dedupe_group_id": "d0cfdc8f8e356f37"
+  },
+  {
+    "id": "e99404ea6c3dff46",
+    "fecha": "2026-12-14",
+    "hora": "19:40",
+    "municipio_detectado": "Yautepec",
+    "location_scope": "municipio",
+    "location_name": "Yautepec",
+    "coordenadas": [
+      18.8891562,
+      -99.0626377
+    ],
+    "buffer_meters": 1000,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/asesinan-balazos-hombre-junto-motoneta-en-par-vial-oaxtepec-yautepec",
+    "resumen": "Asesinan a balazos a hombre en Oaxtepec, Yautepec",
+    "source_name": "Diario de Morelos",
+    "source_title": "Asesinan a balazos a hombre junto a motoneta en el par vial Oaxtepec de Yautepec",
+    "published_at": "2026-12-14T22:00:11-06:00",
+    "scraped_at": "2026-12-16T08:04:09Z",
+    "geo_confidence": "gazetteer",
+    "extraction_confidence": 0.6,
+    "dedupe_group_id": "48a89be0cfe68e62"
+  },
+  {
+    "id": "872aacab9f67befa",
+    "fecha": "2026-12-14",
+    "hora": "20:00",
+    "municipio_detectado": "Jiutepec",
+    "location_scope": "municipio",
+    "location_name": "Jiutepec",
+    "coordenadas": [
+      18.8954874,
+      -99.1732936
+    ],
+    "buffer_meters": 1000,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/investigan-muerte-hombre-hallado-en-barranca",
+    "resumen": "Investigan muerte de hombre hallado en una barranca",
+    "source_name": "Diario de Morelos",
+    "source_title": "Investigan muerte de hombre hallado en una barranca",
+    "published_at": "2026-12-14T12:33:14-06:00",
+    "scraped_at": "2026-12-16T08:04:10Z",
+    "geo_confidence": "gazetteer",
+    "extraction_confidence": 0.6,
+    "dedupe_group_id": "e60551860c355e2b"
+  },
+  {
+    "id": "b8af78135c4375c8",
+    "fecha": "2026-12-13",
+    "hora": "20:00",
+    "municipio_detectado": "Jiutepec",
+    "location_scope": "municipio",
+    "location_name": "Jiutepec",
+    "coordenadas": [
+      18.8954874,
+      -99.1732936
+    ],
+    "buffer_meters": 1000,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/hallan-sin-vida-hombre-con-lesiones-en-cabeza-en-barranca-pedregal-fuentes-en-jiutepec",
+    "resumen": "Hallan sin vida a un hombre en barranca de Jiutepec",
+    "source_name": "Diario de Morelos",
+    "source_title": "Hallan sin vida a un hombre con lesiones en la cabeza en una barranca de Pedregal de las Fuentes, en Jiutepec",
+    "published_at": "2026-12-13T12:37:21-06:00",
+    "scraped_at": "2026-12-16T08:04:10Z",
+    "geo_confidence": "gazetteer",
+    "extraction_confidence": 0.6,
+    "dedupe_group_id": "30c065ff9ed6f82f"
   }
 ]
