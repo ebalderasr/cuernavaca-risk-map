@@ -9046,5 +9046,77 @@
     "geo_confidence": "gazetteer",
     "extraction_confidence": 0.6,
     "dedupe_group_id": "30c065ff9ed6f82f"
+  },
+  {
+    "id": "097c5e9a1764e808",
+    "fecha": "2026-12-17",
+    "hora": null,
+    "municipio_detectado": "Emiliano Zapata",
+    "location_scope": "municipio",
+    "location_name": "Emiliano Zapata",
+    "coordenadas": [
+      18.8478608,
+      -99.1843676
+    ],
+    "buffer_meters": 1000,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/ataque-armado-en-tres-mayo-deja-hombre-sin-vida",
+    "resumen": "Ataque armado en la Tres de Mayo deja un hombre sin vida",
+    "source_name": "Diario de Morelos",
+    "source_title": "Ataque armado en la Tres de Mayo deja un hombre sin vida",
+    "published_at": "2026-12-17T11:13:29-06:00",
+    "scraped_at": "2026-12-17T21:12:55Z",
+    "geo_confidence": "gazetteer",
+    "extraction_confidence": 0.5,
+    "dedupe_group_id": "f2426b0c1eb5e9e8"
+  },
+  {
+    "id": "701748e433f7d00f",
+    "fecha": "2026-12-17",
+    "hora": null,
+    "municipio_detectado": "Temixco",
+    "location_scope": "municipio",
+    "location_name": "Temixco",
+    "coordenadas": [
+      18.8593026,
+      -99.2393666
+    ],
+    "buffer_meters": 1000,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/balacera-en-temixco-deja-hombre-muerto-en-colonia-azteca",
+    "resumen": "Balacera en Temixco deja a un hombre muerto en la colonia Azteca",
+    "source_name": "Diario de Morelos",
+    "source_title": "Balacera en Temixco deja a un hombre muerto en la colonia Azteca",
+    "published_at": "2026-12-17T00:50:00-06:00",
+    "scraped_at": "2026-12-17T21:12:55Z",
+    "geo_confidence": "gazetteer",
+    "extraction_confidence": 0.5,
+    "dedupe_group_id": "f7705c5c1b0955e8"
+  },
+  {
+    "id": "6fb89c0fd0f39fcb",
+    "fecha": "2026-12-16",
+    "hora": null,
+    "municipio_detectado": "Yautepec",
+    "location_scope": "municipio",
+    "location_name": "Yautepec",
+    "coordenadas": [
+      18.8891562,
+      -99.0626377
+    ],
+    "buffer_meters": 1000,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/detienen-motociclista-con-arma-fuego-presunta-droga-en-yautepec",
+    "resumen": "Detienen a motociclista con arma de fuego y presunta droga en Yautepec",
+    "source_name": "Diario de Morelos",
+    "source_title": "Detienen a motociclista con arma de fuego y presunta droga en Yautepec",
+    "published_at": "2026-12-16T20:50:00-06:00",
+    "scraped_at": "2026-12-17T21:12:55Z",
+    "geo_confidence": "gazetteer",
+    "extraction_confidence": 0.5,
+    "dedupe_group_id": "5d5c26556e40a3b5"
   }
 ]
