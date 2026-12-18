@@ -9118,5 +9118,29 @@
     "geo_confidence": "gazetteer",
     "extraction_confidence": 0.5,
     "dedupe_group_id": "5d5c26556e40a3b5"
+  },
+  {
+    "id": "80a40151b8215a03",
+    "fecha": "2026-12-18",
+    "hora": null,
+    "municipio_detectado": null,
+    "location_scope": "colonia",
+    "location_name": "Palmira",
+    "coordenadas": [
+      18.8796992,
+      -99.2222671
+    ],
+    "buffer_meters": 500,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/choque-por-alcance-en-paso-express-deja-dos-lesionados-en-cuernavaca",
+    "resumen": "Choque por alcance en el Paso Express deja dos lesionados en Cuernavaca",
+    "source_name": "Diario de Morelos",
+    "source_title": "Choque por alcance en el Paso Express deja dos lesionados en Cuernavaca",
+    "published_at": "2026-12-18T11:06:12-06:00",
+    "scraped_at": "2026-12-18T21:08:32Z",
+    "geo_confidence": "gazetteer_text",
+    "extraction_confidence": 0.7,
+    "dedupe_group_id": "92b62edb8dfe243c"
   }
 ]
