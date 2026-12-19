@@ -209,7 +209,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 19,
-        "dias_sin_hechos_violentos": 4,
+        "dias_sin_hechos_violentos": 5,
         "last_incident_date": "2026-12-14",
         "first_incident_date": "2026-10-21",
         "location_scope": "municipio",
@@ -251,441 +251,199 @@
         "coordinates": [
           [
             [
-              -99.18827952569612,
-              18.9517043
-            ],
-            [
-              -99.1883526565123,
-              18.952767024561226
-            ],
-            [
-              -99.18857079767226,
-              18.953811565610568
-            ],
-            [
-              -99.18893021672031,
-              18.954820050761068
-            ],
-            [
-              -99.18942476389687,
-              18.955775224552198
-            ],
-            [
-              -99.19004597736263,
-              18.956660743695565
-            ],
-            [
-              -99.19078322798296,
-              18.957461456713116
-            ],
-            [
-              -99.19162390119536,
-              18.958163663183118
-            ],
-            [
-              -99.19255361284806,
-              18.958755348158185
-            ],
-            [
-              -99.19355645531694,
-              18.959226387744348
-            ],
-            [
-              -99.1946152696893,
-              18.959568722323684
-            ],
-            [
-              -99.19571193935768,
-              18.959776494456634
-            ],
-            [
-              -99.1968277,
-              18.959846149104397
-            ],
-            [
-              -99.19794346064232,
-              18.959776494456634
-            ],
-            [
-              -99.1990401303107,
-              18.959568722323684
-            ],
-            [
-              -99.20009894468306,
-              18.959226387744348
-            ],
-            [
-              -99.20110178715194,
-              18.958755348158185
-            ],
-            [
-              -99.20203149880464,
-              18.958163663183118
-            ],
-            [
-              -99.20287217201704,
-              18.957461456713116
-            ],
-            [
-              -99.20360942263737,
-              18.956660743695565
-            ],
-            [
-              -99.20423063610313,
-              18.955775224552198
-            ],
-            [
-              -99.20472518327969,
-              18.954820050761068
-            ],
-            [
-              -99.20508460232774,
-              18.953811565610568
-            ],
-            [
-              -99.2053027434877,
-              18.952767024561226
-            ],
-            [
-              -99.20537587430388,
-              18.9517043
-            ],
-            [
-              -99.2053027434877,
-              18.950641575438773
-            ],
-            [
-              -99.20508460232774,
-              18.94959703438943
-            ],
-            [
-              -99.20472518327969,
-              18.94858854923893
-            ],
-            [
-              -99.20423063610313,
-              18.9476333754478
-            ],
-            [
-              -99.20360942263737,
-              18.946747856304434
-            ],
-            [
-              -99.20287217201704,
-              18.945947143286883
-            ],
-            [
-              -99.20203149880464,
-              18.94524493681688
-            ],
-            [
-              -99.20110178715194,
-              18.944653251841814
-            ],
-            [
-              -99.20009894468306,
-              18.94418221225565
-            ],
-            [
-              -99.1990401303107,
-              18.943839877676314
-            ],
-            [
-              -99.19794346064232,
-              18.943632105543365
-            ],
-            [
-              -99.1968277,
-              18.9435624508956
-            ],
-            [
-              -99.19571193935768,
-              18.943632105543365
-            ],
-            [
-              -99.1946152696893,
-              18.943839877676314
-            ],
-            [
-              -99.19355645531694,
-              18.94418221225565
-            ],
-            [
-              -99.19255361284806,
-              18.944653251841814
-            ],
-            [
-              -99.19162390119536,
-              18.94524493681688
-            ],
-            [
-              -99.19078322798296,
-              18.945947143286883
-            ],
-            [
-              -99.19004597736263,
-              18.946747856304434
-            ],
-            [
-              -99.18942476389687,
-              18.9476333754478
-            ],
-            [
-              -99.18893021672031,
-              18.94858854923893
-            ],
-            [
-              -99.18857079767226,
-              18.94959703438943
-            ],
-            [
-              -99.1883526565123,
-              18.950641575438773
-            ],
-            [
-              -99.18827952569612,
-              18.9517043
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "level": "rojo",
-        "n_incidents": 9,
-        "dias_sin_hechos_violentos": 9,
-        "last_incident_date": "2026-12-09",
-        "first_incident_date": "2026-10-20",
-        "location_scope": "colonia",
-        "location_name": "Antonio Barona",
-        "delitos": [
-          "homicidio"
-        ],
-        "fuentes": [
-          {
-            "title": "Detienen en Cuernavaca a un sujeto por robo de auto tras persecución policial",
-            "url": "https://www.diariodemorelos.com/noticias/detienen-en-cuernavaca-sujeto-por-robo-auto-persecucion-policial"
-          },
-          {
-            "title": "Motociclista lesionado tras caer en un bache en la carretera Cuautla–Cuernavaca, en Cuautlixco",
-            "url": "https://www.diariodemorelos.com/noticias/motociclista-lesionado-caer-en-bache-en-carretera-cuautla-cuernavaca-en-cuautlixco"
-          },
-          {
-            "title": "Carambola en el Paso Express paraliza el tráfico a la altura de Antonio Barona",
-            "url": "https://www.diariodemorelos.com/noticias/carambola-en-paso-express-paraliza-trafico-altura-antonio-barona"
-          },
-          {
-            "title": "Hallan sin vida a Adrián “N” en el Cereso de Atlacholoaya; Fiscalía de Morelos abre investigación",
-            "url": "https://www.diariodemorelos.com/noticias/hallan-sin-vida-adrian-n-en-cereso-atlacholoaya-fiscalia-morelos-abre-investigacion"
-          },
-          {
-            "title": "Mujer muere por heridas de arma blanca en motel de Ocotepec, Cuernavaca",
-            "url": "https://www.diariodemorelos.com/noticias/mujer-muere-por-heridas-arma-blanca-en-motel-ocotepec-cuernavaca"
-          }
-        ],
-        "radius_meters": 900,
-        "geometry_source": "buffer"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -99.22085578255259,
+              -99.21990650986298,
               18.8593026
             ],
             [
-              -99.22101414516193,
-              18.861605169882658
+              -99.22007299363177,
+              18.86172325038946
             ],
             [
-              -99.22148652336182,
-              18.86386834215623
+              -99.22056959635474,
+              18.86410248277963
             ],
             [
-              -99.22226483463028,
-              18.86605339331565
+              -99.22138782102158,
+              18.866399587844658
             ],
             [
-              -99.22333576184572,
-              18.868122936529762
+              -99.2225136675814,
+              18.868575261480007
             ],
             [
-              -99.22468098114658,
-              18.870041561340393
+              -99.22392787248742,
+              18.870592277306567
             ],
             [
-              -99.22627747545762,
-              18.871776439545084
+              -99.22560623830161,
+              18.87241612362432
             ],
             [
-              -99.22809792831859,
-              18.87329788689676
+              -99.22752004771955,
+              18.874015593917107
             ],
             [
-              -99.2301111912763,
-              18.874579871009406
+              -99.22963655493149,
+              18.87536332080476
             ],
             [
-              -99.23228281684334,
-              18.87560045677942
+              -99.23191954591223,
+              18.876436244306568
             ],
             [
-              -99.2345756479042,
-              18.876342181701318
+              -99.23432995805312,
+              18.87721600640395
             ],
             [
-              -99.2369504534837,
-              18.876792354656043
+              -99.23682654853415,
+              18.877689265151222
             ],
             [
               -99.2393666,
-              18.876943273059524
+              18.877847922960015
             ],
             [
-              -99.2417827465163,
-              18.876792354656043
+              -99.24190665146584,
+              18.877689265151222
             ],
             [
-              -99.2441575520958,
-              18.876342181701318
+              -99.24440324194687,
+              18.87721600640395
             ],
             [
-              -99.24645038315666,
-              18.87560045677942
+              -99.24681365408776,
+              18.876436244306568
             ],
             [
-              -99.2486220087237,
-              18.874579871009406
+              -99.2490966450685,
+              18.87536332080476
             ],
             [
-              -99.2506352716814,
-              18.87329788689676
+              -99.25121315228044,
+              18.874015593917107
             ],
             [
-              -99.25245572454237,
-              18.871776439545084
+              -99.25312696169838,
+              18.87241612362432
             ],
             [
-              -99.25405221885342,
-              18.870041561340393
+              -99.25480532751257,
+              18.870592277306567
             ],
             [
-              -99.25539743815428,
-              18.868122936529762
+              -99.2562195324186,
+              18.868575261480007
             ],
             [
-              -99.25646836536971,
-              18.86605339331565
+              -99.25734537897841,
+              18.866399587844658
             ],
             [
-              -99.25724667663818,
-              18.86386834215623
+              -99.25816360364526,
+              18.86410248277963
             ],
             [
-              -99.25771905483806,
-              18.861605169882658
+              -99.25866020636822,
+              18.86172325038946
             ],
             [
-              -99.2578774174474,
+              -99.25882669013701,
               18.8593026
             ],
             [
-              -99.25771905483806,
-              18.85700003011734
+              -99.25866020636822,
+              18.85688194961054
             ],
             [
-              -99.25724667663818,
-              18.85473685784377
+              -99.25816360364526,
+              18.85450271722037
             ],
             [
-              -99.25646836536971,
-              18.85255180668435
+              -99.25734537897841,
+              18.85220561215534
             ],
             [
-              -99.25539743815428,
-              18.850482263470237
+              -99.2562195324186,
+              18.85002993851999
             ],
             [
-              -99.25405221885342,
-              18.848563638659606
+              -99.25480532751257,
+              18.84801292269343
             ],
             [
-              -99.25245572454237,
-              18.846828760454915
+              -99.25312696169838,
+              18.84618907637568
             ],
             [
-              -99.2506352716814,
-              18.845307313103238
+              -99.25121315228044,
+              18.84458960608289
             ],
             [
-              -99.2486220087237,
-              18.844025328990593
+              -99.2490966450685,
+              18.84324187919524
             ],
             [
-              -99.24645038315666,
-              18.84300474322058
+              -99.24681365408776,
+              18.84216895569343
             ],
             [
-              -99.2441575520958,
-              18.84226301829868
+              -99.24440324194687,
+              18.84138919359605
             ],
             [
-              -99.2417827465163,
-              18.841812845343956
+              -99.24190665146584,
+              18.840915934848777
             ],
             [
               -99.2393666,
-              18.841661926940475
+              18.840757277039984
             ],
             [
-              -99.2369504534837,
-              18.841812845343956
+              -99.23682654853415,
+              18.840915934848777
             ],
             [
-              -99.2345756479042,
-              18.84226301829868
+              -99.23432995805312,
+              18.84138919359605
             ],
             [
-              -99.23228281684334,
-              18.84300474322058
+              -99.23191954591223,
+              18.84216895569343
             ],
             [
-              -99.2301111912763,
-              18.844025328990593
+              -99.22963655493149,
+              18.84324187919524
             ],
             [
-              -99.22809792831859,
-              18.845307313103238
+              -99.22752004771955,
+              18.84458960608289
             ],
             [
-              -99.22627747545762,
-              18.846828760454915
+              -99.22560623830161,
+              18.84618907637568
             ],
             [
-              -99.22468098114658,
-              18.848563638659606
+              -99.22392787248742,
+              18.84801292269343
             ],
             [
-              -99.22333576184572,
-              18.850482263470237
+              -99.2225136675814,
+              18.85002993851999
             ],
             [
-              -99.22226483463028,
-              18.85255180668435
+              -99.22138782102158,
+              18.85220561215534
             ],
             [
-              -99.22148652336182,
-              18.85473685784377
+              -99.22056959635474,
+              18.85450271722037
             ],
             [
-              -99.22101414516193,
-              18.85700003011734
+              -99.22007299363177,
+              18.85688194961054
             ],
             [
-              -99.22085578255259,
+              -99.21990650986298,
               18.8593026
             ]
           ]
@@ -693,9 +451,9 @@
       },
       "properties": {
         "level": "rojo",
-        "n_incidents": 16,
+        "n_incidents": 18,
         "dias_sin_hechos_violentos": 1,
-        "last_incident_date": "2026-12-17",
+        "last_incident_date": "2026-12-18",
         "first_incident_date": "2026-10-23",
         "location_scope": "municipio",
         "location_name": "Temixco",
@@ -704,8 +462,16 @@
         ],
         "fuentes": [
           {
+            "title": "Recuperan camión de reparto con reporte de robo en colonia de Yautepec",
+            "url": "https://www.diariodemorelos.com/noticias/recuperan-camion-reparto-con-reporte-robo-en-colonia-yautepec"
+          },
+          {
             "title": "Balacera en Temixco deja a un hombre muerto en la colonia Azteca",
             "url": "https://www.diariodemorelos.com/noticias/balacera-en-temixco-deja-hombre-muerto-en-colonia-azteca"
+          },
+          {
+            "title": "Fortalecerá Fiscalía de Morelos coordinación con autoridades electorales rumbo a comicios de 2027",
+            "url": "https://www.diariodemorelos.com/noticias/fortalecera-fiscalia-morelos-coordinacion-con-autoridades-electorales-rumbo-comicios-2027"
           },
           {
             "title": "Matan a motociclista en violento robo en la colonia 10 de Abril, en Temixco",
@@ -714,17 +480,9 @@
           {
             "title": "Sentencian 16 años a sujeto por crimen cometido en 2025",
             "url": "https://www.diariodemorelos.com/noticias/sentencian-16-anos-sujeto-por-crimen-cometido-en-2025"
-          },
-          {
-            "title": "Sobrevive hombre a ataque armado y pide ayuda en Temixco",
-            "url": "https://www.diariodemorelos.com/noticias/sobrevive-hombre-ataque-armado-pide-ayuda-en-temixco"
-          },
-          {
-            "title": "Sujeto en moto mata a dos hombres en una casa de la colonia 10 de Abril, en Temixco",
-            "url": "https://www.diariodemorelos.com/noticias/sujeto-en-moto-mata-dos-hombres-en-casa-colonia-10-abril-en-temixco"
           }
         ],
-        "radius_meters": 1950,
+        "radius_meters": 2050,
         "geometry_source": "buffer"
       }
     },
@@ -936,7 +694,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 12,
-        "dias_sin_hechos_violentos": 1,
+        "dias_sin_hechos_violentos": 2,
         "last_incident_date": "2026-12-17",
         "first_incident_date": "2026-10-22",
         "location_scope": "municipio",
@@ -1179,7 +937,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 18,
-        "dias_sin_hechos_violentos": 2,
+        "dias_sin_hechos_violentos": 3,
         "last_incident_date": "2026-12-16",
         "first_incident_date": "2026-10-22",
         "location_scope": "municipio",
@@ -1421,7 +1179,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 55,
+        "dias_sin_hechos_violentos": 56,
         "last_incident_date": "2026-10-24",
         "first_incident_date": "2026-10-24",
         "location_scope": "colonia",
@@ -1647,7 +1405,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 52,
+        "dias_sin_hechos_violentos": 53,
         "last_incident_date": "2026-10-27",
         "first_incident_date": "2026-10-27",
         "location_scope": "colonia",
@@ -1873,7 +1631,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 6,
-        "dias_sin_hechos_violentos": 19,
+        "dias_sin_hechos_violentos": 20,
         "last_incident_date": "2026-11-29",
         "first_incident_date": "2026-10-29",
         "location_scope": "colonia",
@@ -2115,7 +1873,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 2,
-        "dias_sin_hechos_violentos": 36,
+        "dias_sin_hechos_violentos": 37,
         "last_incident_date": "2026-11-12",
         "first_incident_date": "2026-11-03",
         "location_scope": "colonia",
@@ -2345,7 +2103,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 43,
+        "dias_sin_hechos_violentos": 44,
         "last_incident_date": "2026-11-05",
         "first_incident_date": "2026-11-05",
         "location_scope": "colonia",
@@ -2571,7 +2329,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 2,
-        "dias_sin_hechos_violentos": 40,
+        "dias_sin_hechos_violentos": 41,
         "last_incident_date": "2026-11-08",
         "first_incident_date": "2026-11-06",
         "location_scope": "colonia",
@@ -2801,7 +2559,7 @@
       "properties": {
         "level": "naranja",
         "n_incidents": 2,
-        "dias_sin_hechos_violentos": 18,
+        "dias_sin_hechos_violentos": 19,
         "last_incident_date": "2026-11-30",
         "first_incident_date": "2026-11-07",
         "location_scope": "colonia",
@@ -3031,7 +2789,7 @@
       "properties": {
         "level": "naranja",
         "n_incidents": 2,
-        "dias_sin_hechos_violentos": 23,
+        "dias_sin_hechos_violentos": 24,
         "last_incident_date": "2026-11-25",
         "first_incident_date": "2026-11-11",
         "location_scope": "colonia",
@@ -3261,7 +3019,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 37,
+        "dias_sin_hechos_violentos": 38,
         "last_incident_date": "2026-11-11",
         "first_incident_date": "2026-11-11",
         "location_scope": "colonia",
@@ -3276,6 +3034,248 @@
           }
         ],
         "radius_meters": 500,
+        "geometry_source": "buffer"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.18875442426855,
+              18.9517043
+            ],
+            [
+              -99.1888234922616,
+              18.952707984307825
+            ],
+            [
+              -99.18902951446825,
+              18.95369449529887
+            ],
+            [
+              -99.1893689657914,
+              18.954646953496564
+            ],
+            [
+              -99.18983603812481,
+              18.955549062077075
+            ],
+            [
+              -99.19042273973136,
+              18.95638538571248
+            ],
+            [
+              -99.1911190319839,
+              18.9571416146735
+            ],
+            [
+              -99.19191300112894,
+              18.957804809672947
+            ],
+            [
+              -99.19279106213428,
+              18.95836362326051
+            ],
+            [
+              -99.19373819113267,
+              18.958808493980772
+            ],
+            [
+              -99.19473818248434,
+              18.95913180997237
+            ],
+            [
+              -99.19577392606003,
+              18.959328039209044
+            ],
+            [
+              -99.1968277,
+              18.95939382415415
+            ],
+            [
+              -99.19788147393997,
+              18.959328039209044
+            ],
+            [
+              -99.19891721751566,
+              18.95913180997237
+            ],
+            [
+              -99.19991720886733,
+              18.958808493980772
+            ],
+            [
+              -99.20086433786572,
+              18.95836362326051
+            ],
+            [
+              -99.20174239887106,
+              18.957804809672947
+            ],
+            [
+              -99.2025363680161,
+              18.9571416146735
+            ],
+            [
+              -99.20323266026864,
+              18.95638538571248
+            ],
+            [
+              -99.20381936187519,
+              18.955549062077075
+            ],
+            [
+              -99.2042864342086,
+              18.954646953496564
+            ],
+            [
+              -99.20462588553175,
+              18.95369449529887
+            ],
+            [
+              -99.2048319077384,
+              18.952707984307825
+            ],
+            [
+              -99.20490097573145,
+              18.9517043
+            ],
+            [
+              -99.2048319077384,
+              18.950700615692174
+            ],
+            [
+              -99.20462588553175,
+              18.94971410470113
+            ],
+            [
+              -99.2042864342086,
+              18.948761646503435
+            ],
+            [
+              -99.20381936187519,
+              18.947859537922923
+            ],
+            [
+              -99.20323266026864,
+              18.94702321428752
+            ],
+            [
+              -99.2025363680161,
+              18.9462669853265
+            ],
+            [
+              -99.20174239887106,
+              18.945603790327052
+            ],
+            [
+              -99.20086433786572,
+              18.94504497673949
+            ],
+            [
+              -99.19991720886733,
+              18.944600106019227
+            ],
+            [
+              -99.19891721751566,
+              18.94427679002763
+            ],
+            [
+              -99.19788147393997,
+              18.944080560790955
+            ],
+            [
+              -99.1968277,
+              18.944014775845847
+            ],
+            [
+              -99.19577392606003,
+              18.944080560790955
+            ],
+            [
+              -99.19473818248434,
+              18.94427679002763
+            ],
+            [
+              -99.19373819113267,
+              18.944600106019227
+            ],
+            [
+              -99.19279106213428,
+              18.94504497673949
+            ],
+            [
+              -99.19191300112894,
+              18.945603790327052
+            ],
+            [
+              -99.1911190319839,
+              18.9462669853265
+            ],
+            [
+              -99.19042273973136,
+              18.94702321428752
+            ],
+            [
+              -99.18983603812481,
+              18.947859537922923
+            ],
+            [
+              -99.1893689657914,
+              18.948761646503435
+            ],
+            [
+              -99.18902951446825,
+              18.94971410470113
+            ],
+            [
+              -99.1888234922616,
+              18.950700615692174
+            ],
+            [
+              -99.18875442426855,
+              18.9517043
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "level": "rojo",
+        "n_incidents": 8,
+        "dias_sin_hechos_violentos": 10,
+        "last_incident_date": "2026-12-09",
+        "first_incident_date": "2026-11-10",
+        "location_scope": "colonia",
+        "location_name": "Antonio Barona",
+        "delitos": [
+          "homicidio"
+        ],
+        "fuentes": [
+          {
+            "title": "Detienen en Cuernavaca a un sujeto por robo de auto tras persecución policial",
+            "url": "https://www.diariodemorelos.com/noticias/detienen-en-cuernavaca-sujeto-por-robo-auto-persecucion-policial"
+          },
+          {
+            "title": "Motociclista lesionado tras caer en un bache en la carretera Cuautla–Cuernavaca, en Cuautlixco",
+            "url": "https://www.diariodemorelos.com/noticias/motociclista-lesionado-caer-en-bache-en-carretera-cuautla-cuernavaca-en-cuautlixco"
+          },
+          {
+            "title": "Carambola en el Paso Express paraliza el tráfico a la altura de Antonio Barona",
+            "url": "https://www.diariodemorelos.com/noticias/carambola-en-paso-express-paraliza-trafico-altura-antonio-barona"
+          },
+          {
+            "title": "Hallan sin vida a Adrián “N” en el Cereso de Atlacholoaya; Fiscalía de Morelos abre investigación",
+            "url": "https://www.diariodemorelos.com/noticias/hallan-sin-vida-adrian-n-en-cereso-atlacholoaya-fiscalia-morelos-abre-investigacion"
+          },
+          {
+            "title": "Mujer muere por heridas de arma blanca en motel de Ocotepec, Cuernavaca",
+            "url": "https://www.diariodemorelos.com/noticias/mujer-muere-por-heridas-arma-blanca-en-motel-ocotepec-cuernavaca"
+          }
+        ],
+        "radius_meters": 850,
         "geometry_source": "buffer"
       }
     },
@@ -3487,7 +3487,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 5,
-        "dias_sin_hechos_violentos": 27,
+        "dias_sin_hechos_violentos": 28,
         "last_incident_date": "2026-11-21",
         "first_incident_date": "2026-11-14",
         "location_scope": "colonia",
@@ -3730,7 +3730,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 30,
+        "dias_sin_hechos_violentos": 31,
         "last_incident_date": "2026-11-18",
         "first_incident_date": "2026-11-18",
         "location_scope": "colonia",
@@ -3956,7 +3956,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 4,
-        "dias_sin_hechos_violentos": 14,
+        "dias_sin_hechos_violentos": 15,
         "last_incident_date": "2026-12-04",
         "first_incident_date": "2026-11-17",
         "location_scope": "colonia",
@@ -4194,7 +4194,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 8,
-        "dias_sin_hechos_violentos": 11,
+        "dias_sin_hechos_violentos": 12,
         "last_incident_date": "2026-12-07",
         "first_incident_date": "2026-11-19",
         "location_scope": "colonia",
@@ -4438,7 +4438,7 @@
       "properties": {
         "level": "naranja",
         "n_incidents": 2,
-        "dias_sin_hechos_violentos": 14,
+        "dias_sin_hechos_violentos": 15,
         "last_incident_date": "2026-12-04",
         "first_incident_date": "2026-11-22",
         "location_scope": "colonia",
@@ -4668,7 +4668,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 2,
-        "dias_sin_hechos_violentos": 24,
+        "dias_sin_hechos_violentos": 25,
         "last_incident_date": "2026-11-24",
         "first_incident_date": "2026-11-23",
         "location_scope": "colonia",
@@ -4898,7 +4898,7 @@
       "properties": {
         "level": "naranja",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 22,
+        "dias_sin_hechos_violentos": 23,
         "last_incident_date": "2026-11-26",
         "first_incident_date": "2026-11-26",
         "location_scope": "colonia",
@@ -5124,7 +5124,7 @@
       "properties": {
         "level": "naranja",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 18,
+        "dias_sin_hechos_violentos": 19,
         "last_incident_date": "2026-11-30",
         "first_incident_date": "2026-11-30",
         "location_scope": "colonia",
@@ -5350,7 +5350,7 @@
       "properties": {
         "level": "naranja",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 12,
+        "dias_sin_hechos_violentos": 13,
         "last_incident_date": "2026-12-06",
         "first_incident_date": "2026-12-06",
         "location_scope": "colonia",
@@ -5576,7 +5576,7 @@
       "properties": {
         "level": "naranja",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 0,
+        "dias_sin_hechos_violentos": 1,
         "last_incident_date": "2026-12-18",
         "first_incident_date": "2026-12-18",
         "location_scope": "colonia",

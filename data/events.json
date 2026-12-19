@@ -9142,5 +9142,53 @@
     "geo_confidence": "gazetteer_text",
     "extraction_confidence": 0.7,
     "dedupe_group_id": "92b62edb8dfe243c"
+  },
+  {
+    "id": "8809cd2aca9f693e",
+    "fecha": "2026-12-18",
+    "hora": null,
+    "municipio_detectado": "Temixco",
+    "location_scope": "municipio",
+    "location_name": "Temixco",
+    "coordenadas": [
+      18.8593026,
+      -99.2393666
+    ],
+    "buffer_meters": 1000,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/recuperan-camion-reparto-con-reporte-robo-en-colonia-yautepec",
+    "resumen": "Recuperan camión de reparto robado en Yautepec",
+    "source_name": "Diario de Morelos",
+    "source_title": "Recuperan camión de reparto con reporte de robo en colonia de Yautepec",
+    "published_at": "2026-12-18T12:43:38-06:00",
+    "scraped_at": "2026-12-19T20:16:07Z",
+    "geo_confidence": "gazetteer",
+    "extraction_confidence": 0.5,
+    "dedupe_group_id": "d88ad8a7de58825e"
+  },
+  {
+    "id": "f5230c169e801ade",
+    "fecha": "2026-12-16",
+    "hora": null,
+    "municipio_detectado": "Temixco",
+    "location_scope": "municipio",
+    "location_name": "Temixco",
+    "coordenadas": [
+      18.8593026,
+      -99.2393666
+    ],
+    "buffer_meters": 1000,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/fortalecera-fiscalia-morelos-coordinacion-con-autoridades-electorales-rumbo-comicios-2027",
+    "resumen": "Fiscalía de Morelos reforzará coordinación electoral para 2027",
+    "source_name": "Diario de Morelos",
+    "source_title": "Fortalecerá Fiscalía de Morelos coordinación con autoridades electorales rumbo a comicios de 2027",
+    "published_at": "2026-12-16T11:39:00-06:00",
+    "scraped_at": "2026-12-19T20:16:08Z",
+    "geo_confidence": "gazetteer",
+    "extraction_confidence": 0.5,
+    "dedupe_group_id": "f10750f259f901c2"
   }
 ]
