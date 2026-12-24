@@ -9454,5 +9454,53 @@
     "geo_confidence": "gazetteer",
     "extraction_confidence": 0.6,
     "dedupe_group_id": "09dcd3a757158ae5"
+  },
+  {
+    "id": "ea3f75d2ee24fe56",
+    "fecha": "2026-12-23",
+    "hora": "23:00",
+    "municipio_detectado": "Temixco",
+    "location_scope": "municipio",
+    "location_name": "Temixco",
+    "coordenadas": [
+      18.8593026,
+      -99.2393666
+    ],
+    "buffer_meters": 1000,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 6,
+    "fuente": "https://www.diariodemorelos.com/noticias/detienen-larri-n-asaltante-encanono-madre-frente-su-hija-en-tejalpa-hallan-6-bolsas-cristal",
+    "resumen": "Larri “N” detenido en Tejalpa tras encañonar a una madre frente a su hija",
+    "source_name": "Diario de Morelos",
+    "source_title": "Detienen a Larri “N”, asaltante que encañonó a una madre frente a su hija en Tejalpa; le hallan 6 bolsas de cristal",
+    "published_at": "2026-12-23T17:36:00-06:00",
+    "scraped_at": "2026-12-24T21:59:49Z",
+    "geo_confidence": "gazetteer",
+    "extraction_confidence": 0.6,
+    "dedupe_group_id": "46086eb842fe9ee7"
+  },
+  {
+    "id": "aeef6b8bf349b299",
+    "fecha": "2026-12-23",
+    "hora": "23:00",
+    "municipio_detectado": "Jiutepec",
+    "location_scope": "municipio",
+    "location_name": "Jiutepec",
+    "coordenadas": [
+      18.8954874,
+      -99.1732936
+    ],
+    "buffer_meters": 1000,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 6,
+    "fuente": "https://www.diariodemorelos.com/noticias/capturan-david-n-durante-cateo-en-colonia-joya-por-presunto-delito-violacion",
+    "resumen": "Capturan a David “N” durante cateo en la colonia La Joya por presunto delito de violación",
+    "source_name": "Diario de Morelos",
+    "source_title": "Capturan a David “N” durante cateo en la colonia La Joya por presunto delito de violación",
+    "published_at": "2026-12-23T11:00:30-06:00",
+    "scraped_at": "2026-12-24T21:59:49Z",
+    "geo_confidence": "gazetteer",
+    "extraction_confidence": 0.6,
+    "dedupe_group_id": "925c1d191fb6c9a8"
   }
 ]
