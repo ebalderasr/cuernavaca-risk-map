@@ -8,232 +8,6 @@
         "coordinates": [
           [
             [
-              -99.25717009140008,
-              18.9981159
-            ],
-            [
-              -99.25721073094867,
-              18.998706302534014
-            ],
-            [
-              -99.2573319542405,
-              18.999286603116982
-            ],
-            [
-              -99.25753168711142,
-              18.999846872645037
-            ],
-            [
-              -99.25780651207666,
-              19.00037752475122
-            ],
-            [
-              -99.25815172680484,
-              19.000869479830868
-            ],
-            [
-              -99.25856142457627,
-              19.001314320396173
-            ],
-            [
-              -99.25902859534848,
-              19.001704435101733
-            ],
-            [
-              -99.25954524570004,
-              19.002033148976768
-            ],
-            [
-              -99.26010253560018,
-              19.00229483763575
-            ],
-            [
-              -99.26069092966422,
-              19.002485023513156
-            ],
-            [
-              -99.26130036030658,
-              19.002600452475907
-            ],
-            [
-              -99.2619204,
-              19.002639149502443
-            ],
-            [
-              -99.26254043969341,
-              19.002600452475907
-            ],
-            [
-              -99.26314987033577,
-              19.002485023513156
-            ],
-            [
-              -99.2637382643998,
-              19.00229483763575
-            ],
-            [
-              -99.26429555429995,
-              19.002033148976768
-            ],
-            [
-              -99.2648122046515,
-              19.001704435101733
-            ],
-            [
-              -99.26527937542372,
-              19.001314320396173
-            ],
-            [
-              -99.26568907319515,
-              19.000869479830868
-            ],
-            [
-              -99.26603428792333,
-              19.00037752475122
-            ],
-            [
-              -99.26630911288856,
-              18.999846872645037
-            ],
-            [
-              -99.26650884575949,
-              18.999286603116982
-            ],
-            [
-              -99.26663006905132,
-              18.998706302534014
-            ],
-            [
-              -99.2666707085999,
-              18.9981159
-            ],
-            [
-              -99.26663006905132,
-              18.997525497465983
-            ],
-            [
-              -99.26650884575949,
-              18.996945196883015
-            ],
-            [
-              -99.26630911288856,
-              18.99638492735496
-            ],
-            [
-              -99.26603428792333,
-              18.995854275248778
-            ],
-            [
-              -99.26568907319515,
-              18.99536232016913
-            ],
-            [
-              -99.26527937542372,
-              18.994917479603824
-            ],
-            [
-              -99.2648122046515,
-              18.994527364898264
-            ],
-            [
-              -99.26429555429995,
-              18.99419865102323
-            ],
-            [
-              -99.2637382643998,
-              18.99393696236425
-            ],
-            [
-              -99.26314987033577,
-              18.99374677648684
-            ],
-            [
-              -99.26254043969341,
-              18.99363134752409
-            ],
-            [
-              -99.2619204,
-              18.993592650497554
-            ],
-            [
-              -99.26130036030658,
-              18.99363134752409
-            ],
-            [
-              -99.26069092966422,
-              18.99374677648684
-            ],
-            [
-              -99.26010253560018,
-              18.99393696236425
-            ],
-            [
-              -99.25954524570004,
-              18.99419865102323
-            ],
-            [
-              -99.25902859534848,
-              18.994527364898264
-            ],
-            [
-              -99.25856142457627,
-              18.994917479603824
-            ],
-            [
-              -99.25815172680484,
-              18.99536232016913
-            ],
-            [
-              -99.25780651207666,
-              18.995854275248778
-            ],
-            [
-              -99.25753168711142,
-              18.99638492735496
-            ],
-            [
-              -99.2573319542405,
-              18.996945196883015
-            ],
-            [
-              -99.25721073094867,
-              18.997525497465983
-            ],
-            [
-              -99.25717009140008,
-              18.9981159
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "level": "amarillo",
-        "n_incidents": 1,
-        "dias_sin_hechos_violentos": 59,
-        "last_incident_date": "2026-10-27",
-        "first_incident_date": "2026-10-27",
-        "location_scope": "colonia",
-        "location_name": "Del Bosque",
-        "delitos": [
-          "homicidio"
-        ],
-        "fuentes": [
-          {
-            "title": "Paramédicos estabilizan a mujer de 68 años tras ataque de perro en Jojutla",
-            "url": "https://www.diariodemorelos.com/noticias/paramedicos-proteccion-civil-salvan-mujer-68-anos-ataque-perro-en-jojutla"
-          }
-        ],
-        "radius_meters": 500,
-        "geometry_source": "buffer"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
               -99.15193035164218,
               18.8954874
             ],
@@ -435,7 +209,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 22,
-        "dias_sin_hechos_violentos": 2,
+        "dias_sin_hechos_violentos": 3,
         "last_incident_date": "2026-12-23",
         "first_incident_date": "2026-10-28",
         "location_scope": "municipio",
@@ -678,7 +452,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 15,
-        "dias_sin_hechos_violentos": 9,
+        "dias_sin_hechos_violentos": 10,
         "last_incident_date": "2026-12-16",
         "first_incident_date": "2026-10-28",
         "location_scope": "municipio",
@@ -920,7 +694,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 16,
-        "dias_sin_hechos_violentos": 2,
+        "dias_sin_hechos_violentos": 3,
         "last_incident_date": "2026-12-23",
         "first_incident_date": "2026-10-28",
         "location_scope": "municipio",
@@ -1162,7 +936,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 6,
-        "dias_sin_hechos_violentos": 26,
+        "dias_sin_hechos_violentos": 27,
         "last_incident_date": "2026-11-29",
         "first_incident_date": "2026-10-29",
         "location_scope": "colonia",
@@ -1404,7 +1178,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 2,
-        "dias_sin_hechos_violentos": 43,
+        "dias_sin_hechos_violentos": 44,
         "last_incident_date": "2026-11-12",
         "first_incident_date": "2026-11-03",
         "location_scope": "colonia",
@@ -1634,7 +1408,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 9,
-        "dias_sin_hechos_violentos": 8,
+        "dias_sin_hechos_violentos": 9,
         "last_incident_date": "2026-12-17",
         "first_incident_date": "2026-11-03",
         "location_scope": "municipio",
@@ -1877,7 +1651,7 @@
       "properties": {
         "level": "naranja",
         "n_incidents": 2,
-        "dias_sin_hechos_violentos": 4,
+        "dias_sin_hechos_violentos": 5,
         "last_incident_date": "2026-12-21",
         "first_incident_date": "2026-11-05",
         "location_scope": "colonia",
@@ -2107,7 +1881,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 3,
-        "dias_sin_hechos_violentos": 3,
+        "dias_sin_hechos_violentos": 4,
         "last_incident_date": "2026-12-22",
         "first_incident_date": "2026-11-06",
         "location_scope": "colonia",
@@ -2341,7 +2115,7 @@
       "properties": {
         "level": "naranja",
         "n_incidents": 2,
-        "dias_sin_hechos_violentos": 25,
+        "dias_sin_hechos_violentos": 26,
         "last_incident_date": "2026-11-30",
         "first_incident_date": "2026-11-07",
         "location_scope": "colonia",
@@ -2571,7 +2345,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 2,
-        "dias_sin_hechos_violentos": 30,
+        "dias_sin_hechos_violentos": 31,
         "last_incident_date": "2026-11-25",
         "first_incident_date": "2026-11-11",
         "location_scope": "colonia",
@@ -2801,7 +2575,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 44,
+        "dias_sin_hechos_violentos": 45,
         "last_incident_date": "2026-11-11",
         "first_incident_date": "2026-11-11",
         "location_scope": "colonia",
@@ -3027,7 +2801,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 8,
-        "dias_sin_hechos_violentos": 16,
+        "dias_sin_hechos_violentos": 17,
         "last_incident_date": "2026-12-09",
         "first_incident_date": "2026-11-10",
         "location_scope": "colonia",
@@ -3269,7 +3043,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 5,
-        "dias_sin_hechos_violentos": 34,
+        "dias_sin_hechos_violentos": 35,
         "last_incident_date": "2026-11-21",
         "first_incident_date": "2026-11-14",
         "location_scope": "colonia",
@@ -3512,7 +3286,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 37,
+        "dias_sin_hechos_violentos": 38,
         "last_incident_date": "2026-11-18",
         "first_incident_date": "2026-11-18",
         "location_scope": "colonia",
@@ -3738,7 +3512,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 4,
-        "dias_sin_hechos_violentos": 21,
+        "dias_sin_hechos_violentos": 22,
         "last_incident_date": "2026-12-04",
         "first_incident_date": "2026-11-17",
         "location_scope": "colonia",
@@ -3976,7 +3750,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 12,
-        "dias_sin_hechos_violentos": 4,
+        "dias_sin_hechos_violentos": 5,
         "last_incident_date": "2026-12-21",
         "first_incident_date": "2026-11-19",
         "location_scope": "colonia",
@@ -4220,7 +3994,7 @@
       "properties": {
         "level": "naranja",
         "n_incidents": 2,
-        "dias_sin_hechos_violentos": 21,
+        "dias_sin_hechos_violentos": 22,
         "last_incident_date": "2026-12-04",
         "first_incident_date": "2026-11-22",
         "location_scope": "colonia",
@@ -4450,7 +4224,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 2,
-        "dias_sin_hechos_violentos": 31,
+        "dias_sin_hechos_violentos": 32,
         "last_incident_date": "2026-11-24",
         "first_incident_date": "2026-11-23",
         "location_scope": "colonia",
@@ -4678,9 +4452,9 @@
         ]
       },
       "properties": {
-        "level": "naranja",
+        "level": "amarillo",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 29,
+        "dias_sin_hechos_violentos": 30,
         "last_incident_date": "2026-11-26",
         "first_incident_date": "2026-11-26",
         "location_scope": "colonia",
@@ -4906,7 +4680,7 @@
       "properties": {
         "level": "naranja",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 25,
+        "dias_sin_hechos_violentos": 26,
         "last_incident_date": "2026-11-30",
         "first_incident_date": "2026-11-30",
         "location_scope": "colonia",
@@ -5132,7 +4906,7 @@
       "properties": {
         "level": "naranja",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 19,
+        "dias_sin_hechos_violentos": 20,
         "last_incident_date": "2026-12-06",
         "first_incident_date": "2026-12-06",
         "location_scope": "colonia",
@@ -5358,7 +5132,7 @@
       "properties": {
         "level": "naranja",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 7,
+        "dias_sin_hechos_violentos": 8,
         "last_incident_date": "2026-12-18",
         "first_incident_date": "2026-12-18",
         "location_scope": "colonia",
