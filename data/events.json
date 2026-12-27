@@ -9502,5 +9502,53 @@
     "geo_confidence": "gazetteer",
     "extraction_confidence": 0.6,
     "dedupe_group_id": "925c1d191fb6c9a8"
+  },
+  {
+    "id": "2d4a3a57a9d5109a",
+    "fecha": "2026-12-27",
+    "hora": null,
+    "municipio_detectado": "Temixco",
+    "location_scope": "municipio",
+    "location_name": "Temixco",
+    "coordenadas": [
+      18.8593026,
+      -99.2393666
+    ],
+    "buffer_meters": 1000,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/localizan-cuerpo-en-avanzado-estado-descomposicion-en-barranca-temixco",
+    "resumen": "Cuerpo en descomposición en Temixco: hallazgo en la colonia Rubén Jaramillo",
+    "source_name": "Diario de Morelos",
+    "source_title": "Localizan cuerpo en avanzado estado de descomposición en barranca de Temixco",
+    "published_at": "2026-12-27T13:46:15-06:00",
+    "scraped_at": "2026-12-27T21:27:13Z",
+    "geo_confidence": "gazetteer",
+    "extraction_confidence": 0.5,
+    "dedupe_group_id": "db5e68167f882ad7"
+  },
+  {
+    "id": "ff7c9fb2e7962fcb",
+    "fecha": "2026-12-26",
+    "hora": null,
+    "municipio_detectado": "Yautepec",
+    "location_scope": "municipio",
+    "location_name": "Yautepec",
+    "coordenadas": [
+      18.8891562,
+      -99.0626377
+    ],
+    "buffer_meters": 1000,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/localizan-restos-humanos-en-camino-terraceria-colonia-copalar-en-yautepec",
+    "resumen": "Restos humanos localizados en El Copalar, Yautepec",
+    "source_name": "Diario de Morelos",
+    "source_title": "Localizan restos humanos en camino de terracería de la colonia El Copalar, en Yautepec",
+    "published_at": "2026-12-26T14:07:25-06:00",
+    "scraped_at": "2026-12-27T21:27:13Z",
+    "geo_confidence": "gazetteer",
+    "extraction_confidence": 0.5,
+    "dedupe_group_id": "f8848847756c3836"
   }
 ]
