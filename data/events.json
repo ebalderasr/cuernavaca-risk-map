@@ -9550,5 +9550,101 @@
     "geo_confidence": "gazetteer",
     "extraction_confidence": 0.5,
     "dedupe_group_id": "f8848847756c3836"
+  },
+  {
+    "id": "bd6363d13a15e521",
+    "fecha": "2026-12-29",
+    "hora": null,
+    "municipio_detectado": "Jiutepec",
+    "location_scope": "municipio",
+    "location_name": "Jiutepec",
+    "coordenadas": [
+      18.8954874,
+      -99.1732936
+    ],
+    "buffer_meters": 1000,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/dictan-mas-16-anos-carcel-sujeto-por-ordenar-asesinato-en-2025",
+    "resumen": "Dictan más de 16 años de cárcel a sujeto por ordenar un asesinato en 2025",
+    "source_name": "Diario de Morelos",
+    "source_title": "Dictan más de 16 años de cárcel a sujeto por ordenar un asesinato en 2025",
+    "published_at": "2026-12-29T16:00:00-06:00",
+    "scraped_at": "2026-12-29T22:43:02Z",
+    "geo_confidence": "gazetteer",
+    "extraction_confidence": 0.5,
+    "dedupe_group_id": "b77cf1b3703de37e"
+  },
+  {
+    "id": "5d7f767a245a071a",
+    "fecha": "2026-12-29",
+    "hora": null,
+    "municipio_detectado": null,
+    "location_scope": "colonia",
+    "location_name": "Jacarandas",
+    "coordenadas": [
+      18.9218067,
+      -99.2210612
+    ],
+    "buffer_meters": 500,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/detienen-cuatro-presuntos-vendedores-droga-en-colonia-jacarandas-llevaban-moto-robada",
+    "resumen": "Detienen a cuatro presuntos vendedores de droga en Jacarandas; llevaban una moto robada",
+    "source_name": "Diario de Morelos",
+    "source_title": "Detienen a cuatro presuntos vendedores de droga en la colonia Jacarandas; llevaban una moto robada",
+    "published_at": "2026-12-29T11:58:45-06:00",
+    "scraped_at": "2026-12-29T22:43:02Z",
+    "geo_confidence": "gazetteer_text",
+    "extraction_confidence": 0.5,
+    "dedupe_group_id": "13df2c39d63c9dde"
+  },
+  {
+    "id": "3682cb76b7b7dc8a",
+    "fecha": "2026-12-23",
+    "hora": null,
+    "municipio_detectado": "Jiutepec",
+    "location_scope": "colonia",
+    "location_name": "Jacarandas",
+    "coordenadas": [
+      18.9218067,
+      -99.2210612
+    ],
+    "buffer_meters": 500,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/cae-segundo-asesino-agentes-aic-en-jiutepec-detienen-marco-antonio-n-casi-ano-despues-ataque-en-campestre",
+    "resumen": "Segundo asesino de agentes de la AIC en Jiutepec: detienen a Marco Antonio “N” casi un año después",
+    "source_name": "Diario de Morelos",
+    "source_title": "Cae segundo asesino de agentes de la AIC en Jiutepec: detienen a Marco Antonio “N” casi un año después del ataque en la Campestre",
+    "published_at": "2026-12-23T14:29:18-06:00",
+    "scraped_at": "2026-12-29T22:43:02Z",
+    "geo_confidence": "gazetteer_text",
+    "extraction_confidence": 0.7,
+    "dedupe_group_id": "479164f2a758c5b6"
+  },
+  {
+    "id": "3cc947d1a880d125",
+    "fecha": "2026-12-22",
+    "hora": null,
+    "municipio_detectado": "Jiutepec",
+    "location_scope": "colonia",
+    "location_name": "Jacarandas",
+    "coordenadas": [
+      18.9218067,
+      -99.2210612
+    ],
+    "buffer_meters": 500,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/desarticulan-celula-extorsionaba-transportistas-zona-metropolitana-cuernavaca",
+    "resumen": "Célula que extorsionaba a transportistas fue desarticulada en Cuernavaca",
+    "source_name": "Diario de Morelos",
+    "source_title": "Desarticulan célula que extorsionaba a transportistas de la zona metropolitana de Cuernavaca",
+    "published_at": "2026-12-22T15:57:18-06:00",
+    "scraped_at": "2026-12-29T22:43:03Z",
+    "geo_confidence": "gazetteer_text",
+    "extraction_confidence": 0.7,
+    "dedupe_group_id": "af51332d3c9a5b44"
   }
 ]
