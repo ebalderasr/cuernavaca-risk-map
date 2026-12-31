@@ -9646,5 +9646,53 @@
     "geo_confidence": "gazetteer_text",
     "extraction_confidence": 0.7,
     "dedupe_group_id": "af51332d3c9a5b44"
+  },
+  {
+    "id": "c259b1cf9e9735c2",
+    "fecha": "2026-12-31",
+    "hora": "02:00",
+    "municipio_detectado": null,
+    "location_scope": "colonia",
+    "location_name": "Delicias",
+    "coordenadas": [
+      18.9396574,
+      -99.2023662
+    ],
+    "buffer_meters": 500,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 6,
+    "fuente": "https://www.diariodemorelos.com/noticias/destroza-automovilista-su-vehiculo-chocar-contra-barras-metalicas-en-glorieta-diana",
+    "resumen": "Glorieta de Diana: automovilista destroza su vehículo al chocar contra barras metálicas",
+    "source_name": "Diario de Morelos",
+    "source_title": "Destroza automovilista su vehículo tras chocar contra barras metálicas en la glorieta de Diana",
+    "published_at": "2026-12-31T08:01:40-06:00",
+    "scraped_at": "2026-12-31T22:40:21Z",
+    "geo_confidence": "gazetteer_text",
+    "extraction_confidence": 0.8,
+    "dedupe_group_id": "fcd9bdae40a34ccc"
+  },
+  {
+    "id": "212f4295be7b6fea",
+    "fecha": "2026-12-22",
+    "hora": "19:15",
+    "municipio_detectado": null,
+    "location_scope": "colonia",
+    "location_name": "Del Empleado",
+    "coordenadas": [
+      18.9436225,
+      -99.2416338
+    ],
+    "buffer_meters": 500,
+    "tipo_delito": "homicidio",
+    "nivel_inicial": 5,
+    "fuente": "https://www.diariodemorelos.com/noticias/atacan-balazos-colectiva-ruta-9-en-cuautla-chofer-huye-ileso",
+    "resumen": "Cuautla: atacan a balazos a colectiva de la ruta 9; el chofer resulta ileso",
+    "source_name": "Diario de Morelos",
+    "source_title": "Atacan a balazos a colectiva de la ruta 9 en Cuautla; chofer huye ileso",
+    "published_at": "2026-12-22T20:33:36-06:00",
+    "scraped_at": "2026-12-31T22:40:22Z",
+    "geo_confidence": "gazetteer_text",
+    "extraction_confidence": 0.8,
+    "dedupe_group_id": "f8c385254072d99b"
   }
 ]
