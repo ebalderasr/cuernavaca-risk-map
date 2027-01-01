@@ -8,248 +8,6 @@
         "coordinates": [
           [
             [
-              -99.04459830580248,
-              18.8891562
-            ],
-            [
-              -99.04475263532058,
-              18.891399729629256
-            ],
-            [
-              -99.04521298325402,
-              18.893604871844534
-            ],
-            [
-              -99.04597147292202,
-              18.895733896051144
-            ],
-            [
-              -99.04701512635607,
-              18.897750374054638
-            ],
-            [
-              -99.04832608635657,
-              18.899619803357304
-            ],
-            [
-              -99.04988192203444,
-              18.901310197505467
-            ],
-            [
-              -99.05165601260987,
-              18.902792633386586
-            ],
-            [
-              -99.05361800290125,
-              18.904041746111726
-            ],
-            [
-              -99.0557343227107,
-              18.905036163015843
-            ],
-            [
-              -99.05796876121957,
-              18.905758869350002
-            ],
-            [
-              -99.06028308656543,
-              18.90619749940845
-            ],
-            [
-              -99.0626377,
-              18.90634454810928
-            ],
-            [
-              -99.06499231343456,
-              18.90619749940845
-            ],
-            [
-              -99.06730663878042,
-              18.905758869350002
-            ],
-            [
-              -99.06954107728929,
-              18.905036163015843
-            ],
-            [
-              -99.07165739709875,
-              18.904041746111726
-            ],
-            [
-              -99.07361938739012,
-              18.902792633386586
-            ],
-            [
-              -99.07539347796555,
-              18.901310197505467
-            ],
-            [
-              -99.07694931364342,
-              18.899619803357304
-            ],
-            [
-              -99.07826027364392,
-              18.897750374054638
-            ],
-            [
-              -99.07930392707797,
-              18.895733896051144
-            ],
-            [
-              -99.08006241674597,
-              18.893604871844534
-            ],
-            [
-              -99.08052276467942,
-              18.891399729629256
-            ],
-            [
-              -99.08067709419751,
-              18.8891562
-            ],
-            [
-              -99.08052276467942,
-              18.88691267037074
-            ],
-            [
-              -99.08006241674597,
-              18.884707528155463
-            ],
-            [
-              -99.07930392707797,
-              18.882578503948853
-            ],
-            [
-              -99.07826027364392,
-              18.88056202594536
-            ],
-            [
-              -99.07694931364342,
-              18.878692596642694
-            ],
-            [
-              -99.07539347796555,
-              18.87700220249453
-            ],
-            [
-              -99.07361938739012,
-              18.87551976661341
-            ],
-            [
-              -99.07165739709875,
-              18.87427065388827
-            ],
-            [
-              -99.06954107728929,
-              18.873276236984154
-            ],
-            [
-              -99.06730663878042,
-              18.872553530649995
-            ],
-            [
-              -99.06499231343456,
-              18.872114900591548
-            ],
-            [
-              -99.0626377,
-              18.871967851890716
-            ],
-            [
-              -99.06028308656543,
-              18.872114900591548
-            ],
-            [
-              -99.05796876121957,
-              18.872553530649995
-            ],
-            [
-              -99.0557343227107,
-              18.873276236984154
-            ],
-            [
-              -99.05361800290125,
-              18.87427065388827
-            ],
-            [
-              -99.05165601260987,
-              18.87551976661341
-            ],
-            [
-              -99.04988192203444,
-              18.87700220249453
-            ],
-            [
-              -99.04832608635657,
-              18.878692596642694
-            ],
-            [
-              -99.04701512635607,
-              18.88056202594536
-            ],
-            [
-              -99.04597147292202,
-              18.882578503948853
-            ],
-            [
-              -99.04521298325402,
-              18.884707528155463
-            ],
-            [
-              -99.04475263532058,
-              18.88691267037074
-            ],
-            [
-              -99.04459830580248,
-              18.8891562
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "level": "rojo",
-        "n_incidents": 15,
-        "dias_sin_hechos_violentos": 5,
-        "last_incident_date": "2026-12-26",
-        "first_incident_date": "2026-11-02",
-        "location_scope": "municipio",
-        "location_name": "Yautepec",
-        "delitos": [
-          "homicidio"
-        ],
-        "fuentes": [
-          {
-            "title": "Localizan restos humanos en camino de terracería de la colonia El Copalar, en Yautepec",
-            "url": "https://www.diariodemorelos.com/noticias/localizan-restos-humanos-en-camino-terraceria-colonia-copalar-en-yautepec"
-          },
-          {
-            "title": "Detienen a motociclista con arma de fuego y presunta droga en Yautepec",
-            "url": "https://www.diariodemorelos.com/noticias/detienen-motociclista-con-arma-fuego-presunta-droga-en-yautepec"
-          },
-          {
-            "title": "Asesinan a balazos a hombre junto a motoneta en el par vial Oaxtepec de Yautepec",
-            "url": "https://www.diariodemorelos.com/noticias/asesinan-balazos-hombre-junto-motoneta-en-par-vial-oaxtepec-yautepec"
-          },
-          {
-            "title": "Aprehenden a tres sujetos por desaparición de dos adolescentes",
-            "url": "https://www.diariodemorelos.com/noticias/aprehenden-tres-sujetos-por-desaparicion-dos-adolescentes"
-          },
-          {
-            "title": "Cae motociclista con 24 dosis de cristal tras maniobra riesgosa en Oacalco, Yautepec",
-            "url": "https://www.diariodemorelos.com/noticias/cae-motociclista-con-24-dosis-cristal-maniobra-riesgosa-en-oacalco-yautepec"
-          }
-        ],
-        "radius_meters": 1900,
-        "geometry_source": "buffer"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
               -99.25012351692,
               18.929291
             ],
@@ -451,7 +209,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 2,
-        "dias_sin_hechos_violentos": 49,
+        "dias_sin_hechos_violentos": 50,
         "last_incident_date": "2026-11-12",
         "first_incident_date": "2026-11-03",
         "location_scope": "colonia",
@@ -681,7 +439,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 21,
-        "dias_sin_hechos_violentos": 2,
+        "dias_sin_hechos_violentos": 3,
         "last_incident_date": "2026-12-29",
         "first_incident_date": "2026-11-03",
         "location_scope": "municipio",
@@ -924,7 +682,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 9,
-        "dias_sin_hechos_violentos": 14,
+        "dias_sin_hechos_violentos": 15,
         "last_incident_date": "2026-12-17",
         "first_incident_date": "2026-11-03",
         "location_scope": "municipio",
@@ -1167,7 +925,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 15,
-        "dias_sin_hechos_violentos": 4,
+        "dias_sin_hechos_violentos": 5,
         "last_incident_date": "2026-12-27",
         "first_incident_date": "2026-11-03",
         "location_scope": "municipio",
@@ -1409,7 +1167,7 @@
       "properties": {
         "level": "naranja",
         "n_incidents": 2,
-        "dias_sin_hechos_violentos": 10,
+        "dias_sin_hechos_violentos": 11,
         "last_incident_date": "2026-12-21",
         "first_incident_date": "2026-11-05",
         "location_scope": "colonia",
@@ -1428,6 +1186,248 @@
           }
         ],
         "radius_meters": 550,
+        "geometry_source": "buffer"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.04507302670243,
+              18.8891562
+            ],
+            [
+              -99.0452232949174,
+              18.891340689375856
+            ],
+            [
+              -99.04567152843154,
+              18.893487801532835
+            ],
+            [
+              -99.04641005784512,
+              18.89556079878664
+            ],
+            [
+              -99.04742624671512,
+              18.89752421157952
+            ],
+            [
+              -99.04870270776824,
+              18.89934444537422
+            ],
+            [
+              -99.05021760040195,
+              18.90099035546585
+            ],
+            [
+              -99.0519450043833,
+              18.90243377987641
+            ],
+            [
+              -99.0538553633512,
+              18.903650021214048
+            ],
+            [
+              -99.0559159905341,
+              18.904618269252268
+            ],
+            [
+              -99.05809162802959,
+              18.905321956998684
+            ],
+            [
+              -99.06034505007688,
+              18.90574904416086
+            ],
+            [
+              -99.0626377,
+              18.905892223159036
+            ],
+            [
+              -99.06493034992312,
+              18.90574904416086
+            ],
+            [
+              -99.0671837719704,
+              18.905321956998684
+            ],
+            [
+              -99.06935940946589,
+              18.904618269252268
+            ],
+            [
+              -99.07142003664879,
+              18.903650021214048
+            ],
+            [
+              -99.0733303956167,
+              18.90243377987641
+            ],
+            [
+              -99.07505779959804,
+              18.90099035546585
+            ],
+            [
+              -99.07657269223175,
+              18.89934444537422
+            ],
+            [
+              -99.07784915328487,
+              18.89752421157952
+            ],
+            [
+              -99.07886534215487,
+              18.89556079878664
+            ],
+            [
+              -99.07960387156845,
+              18.893487801532835
+            ],
+            [
+              -99.08005210508259,
+              18.891340689375856
+            ],
+            [
+              -99.08020237329757,
+              18.8891562
+            ],
+            [
+              -99.08005210508259,
+              18.88697171062414
+            ],
+            [
+              -99.07960387156845,
+              18.884824598467162
+            ],
+            [
+              -99.07886534215487,
+              18.882751601213357
+            ],
+            [
+              -99.07784915328487,
+              18.88078818842048
+            ],
+            [
+              -99.07657269223175,
+              18.87896795462578
+            ],
+            [
+              -99.07505779959804,
+              18.877322044534147
+            ],
+            [
+              -99.0733303956167,
+              18.875878620123586
+            ],
+            [
+              -99.07142003664879,
+              18.87466237878595
+            ],
+            [
+              -99.06935940946589,
+              18.87369413074773
+            ],
+            [
+              -99.0671837719704,
+              18.872990443001314
+            ],
+            [
+              -99.06493034992312,
+              18.872563355839137
+            ],
+            [
+              -99.0626377,
+              18.87242017684096
+            ],
+            [
+              -99.06034505007688,
+              18.872563355839137
+            ],
+            [
+              -99.05809162802959,
+              18.872990443001314
+            ],
+            [
+              -99.0559159905341,
+              18.87369413074773
+            ],
+            [
+              -99.0538553633512,
+              18.87466237878595
+            ],
+            [
+              -99.0519450043833,
+              18.875878620123586
+            ],
+            [
+              -99.05021760040195,
+              18.877322044534147
+            ],
+            [
+              -99.04870270776824,
+              18.87896795462578
+            ],
+            [
+              -99.04742624671512,
+              18.88078818842048
+            ],
+            [
+              -99.04641005784512,
+              18.882751601213357
+            ],
+            [
+              -99.04567152843154,
+              18.884824598467162
+            ],
+            [
+              -99.0452232949174,
+              18.88697171062414
+            ],
+            [
+              -99.04507302670243,
+              18.8891562
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "level": "rojo",
+        "n_incidents": 14,
+        "dias_sin_hechos_violentos": 6,
+        "last_incident_date": "2026-12-26",
+        "first_incident_date": "2026-11-05",
+        "location_scope": "municipio",
+        "location_name": "Yautepec",
+        "delitos": [
+          "homicidio"
+        ],
+        "fuentes": [
+          {
+            "title": "Localizan restos humanos en camino de terracería de la colonia El Copalar, en Yautepec",
+            "url": "https://www.diariodemorelos.com/noticias/localizan-restos-humanos-en-camino-terraceria-colonia-copalar-en-yautepec"
+          },
+          {
+            "title": "Detienen a motociclista con arma de fuego y presunta droga en Yautepec",
+            "url": "https://www.diariodemorelos.com/noticias/detienen-motociclista-con-arma-fuego-presunta-droga-en-yautepec"
+          },
+          {
+            "title": "Asesinan a balazos a hombre junto a motoneta en el par vial Oaxtepec de Yautepec",
+            "url": "https://www.diariodemorelos.com/noticias/asesinan-balazos-hombre-junto-motoneta-en-par-vial-oaxtepec-yautepec"
+          },
+          {
+            "title": "Aprehenden a tres sujetos por desaparición de dos adolescentes",
+            "url": "https://www.diariodemorelos.com/noticias/aprehenden-tres-sujetos-por-desaparicion-dos-adolescentes"
+          },
+          {
+            "title": "Cae motociclista con 24 dosis de cristal tras maniobra riesgosa en Oacalco, Yautepec",
+            "url": "https://www.diariodemorelos.com/noticias/cae-motociclista-con-24-dosis-cristal-maniobra-riesgosa-en-oacalco-yautepec"
+          }
+        ],
+        "radius_meters": 1850,
         "geometry_source": "buffer"
       }
     },
@@ -1639,7 +1639,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 3,
-        "dias_sin_hechos_violentos": 9,
+        "dias_sin_hechos_violentos": 10,
         "last_incident_date": "2026-12-22",
         "first_incident_date": "2026-11-06",
         "location_scope": "colonia",
@@ -1873,7 +1873,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 2,
-        "dias_sin_hechos_violentos": 31,
+        "dias_sin_hechos_violentos": 32,
         "last_incident_date": "2026-11-30",
         "first_incident_date": "2026-11-07",
         "location_scope": "colonia",
@@ -2103,7 +2103,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 2,
-        "dias_sin_hechos_violentos": 36,
+        "dias_sin_hechos_violentos": 37,
         "last_incident_date": "2026-11-25",
         "first_incident_date": "2026-11-11",
         "location_scope": "colonia",
@@ -2333,7 +2333,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 50,
+        "dias_sin_hechos_violentos": 51,
         "last_incident_date": "2026-11-11",
         "first_incident_date": "2026-11-11",
         "location_scope": "colonia",
@@ -2559,7 +2559,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 8,
-        "dias_sin_hechos_violentos": 22,
+        "dias_sin_hechos_violentos": 23,
         "last_incident_date": "2026-12-09",
         "first_incident_date": "2026-11-10",
         "location_scope": "colonia",
@@ -2801,7 +2801,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 5,
-        "dias_sin_hechos_violentos": 40,
+        "dias_sin_hechos_violentos": 41,
         "last_incident_date": "2026-11-21",
         "first_incident_date": "2026-11-14",
         "location_scope": "colonia",
@@ -3044,7 +3044,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 43,
+        "dias_sin_hechos_violentos": 44,
         "last_incident_date": "2026-11-18",
         "first_incident_date": "2026-11-18",
         "location_scope": "colonia",
@@ -3270,7 +3270,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 4,
-        "dias_sin_hechos_violentos": 27,
+        "dias_sin_hechos_violentos": 28,
         "last_incident_date": "2026-12-04",
         "first_incident_date": "2026-11-17",
         "location_scope": "colonia",
@@ -3508,7 +3508,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 12,
-        "dias_sin_hechos_violentos": 10,
+        "dias_sin_hechos_violentos": 11,
         "last_incident_date": "2026-12-21",
         "first_incident_date": "2026-11-19",
         "location_scope": "colonia",
@@ -3752,7 +3752,7 @@
       "properties": {
         "level": "naranja",
         "n_incidents": 2,
-        "dias_sin_hechos_violentos": 27,
+        "dias_sin_hechos_violentos": 28,
         "last_incident_date": "2026-12-04",
         "first_incident_date": "2026-11-22",
         "location_scope": "colonia",
@@ -3982,7 +3982,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 3,
-        "dias_sin_hechos_violentos": 9,
+        "dias_sin_hechos_violentos": 10,
         "last_incident_date": "2026-12-22",
         "first_incident_date": "2026-11-23",
         "location_scope": "colonia",
@@ -4216,7 +4216,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 35,
+        "dias_sin_hechos_violentos": 36,
         "last_incident_date": "2026-11-26",
         "first_incident_date": "2026-11-26",
         "location_scope": "colonia",
@@ -4442,7 +4442,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 4,
-        "dias_sin_hechos_violentos": 32,
+        "dias_sin_hechos_violentos": 33,
         "last_incident_date": "2026-11-29",
         "first_incident_date": "2026-11-25",
         "location_scope": "colonia",
@@ -4680,7 +4680,7 @@
       "properties": {
         "level": "amarillo",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 31,
+        "dias_sin_hechos_violentos": 32,
         "last_incident_date": "2026-11-30",
         "first_incident_date": "2026-11-30",
         "location_scope": "colonia",
@@ -4906,7 +4906,7 @@
       "properties": {
         "level": "naranja",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 25,
+        "dias_sin_hechos_violentos": 26,
         "last_incident_date": "2026-12-06",
         "first_incident_date": "2026-12-06",
         "location_scope": "colonia",
@@ -5132,7 +5132,7 @@
       "properties": {
         "level": "naranja",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 13,
+        "dias_sin_hechos_violentos": 14,
         "last_incident_date": "2026-12-18",
         "first_incident_date": "2026-12-18",
         "location_scope": "colonia",
@@ -5358,7 +5358,7 @@
       "properties": {
         "level": "rojo",
         "n_incidents": 3,
-        "dias_sin_hechos_violentos": 2,
+        "dias_sin_hechos_violentos": 3,
         "last_incident_date": "2026-12-29",
         "first_incident_date": "2026-12-22",
         "location_scope": "colonia",
@@ -5592,7 +5592,7 @@
       "properties": {
         "level": "naranja",
         "n_incidents": 1,
-        "dias_sin_hechos_violentos": 0,
+        "dias_sin_hechos_violentos": 1,
         "last_incident_date": "2026-12-31",
         "first_incident_date": "2026-12-31",
         "location_scope": "colonia",
